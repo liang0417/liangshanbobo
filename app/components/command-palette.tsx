@@ -1,9 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { navigation, projects } from "~/data/site";
+import { navigation } from "~/data/site";
 
 const commands = [
   ...navigation.map((item) => ({ label: item.label, hint: "页面", href: item.href })),
-  ...projects.map((project) => ({ label: project.name, hint: "作品", href: "/projects" })),
 ];
 
 export function CommandPalette() {
@@ -51,7 +50,7 @@ export function CommandPalette() {
       <div className="command-panel" role="dialog" aria-modal="true" aria-label="快速导航" onMouseDown={(event) => event.stopPropagation()}>
         <div className="command-input-wrap">
           <span aria-hidden="true">⌕</span>
-          <input ref={inputRef} value={query} onChange={(event) => setQuery(event.target.value)} placeholder="搜索页面或作品…" />
+          <input ref={inputRef} value={query} onChange={(event) => setQuery(event.target.value)} placeholder="搜索页面…" />
           <kbd>ESC</kbd>
         </div>
         <div className="command-results">

@@ -17,7 +17,7 @@ export default function Articles({ loaderData }: Route.ComponentProps) {
   return (
     <main id="main-content" className="page section-frame">
       <header className="page-hero">
-        <p className="eyebrow">WRITING / FIELD NOTES</p>
+        <p className="eyebrow">写作归档</p>
         <h1>文章与笔记</h1>
         <p className="lede">关于 AI 工程、产品设计、复杂系统和把事情真正做完的实践记录。</p>
       </header>

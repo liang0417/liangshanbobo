@@ -9,13 +9,15 @@ export default function About() {
     <main id="main-content" className="page section-frame">
       <header className="about-hero">
         <div>
-          <p className="eyebrow">ABOUT / THE HUMAN IN THE LOOP</p>
-          <h1>关于我</h1>
+          <p className="eyebrow">关于</p>
+          <h1>Liangshanbobo</h1>
           <p className="lede">在技术、产品与真实问题之间持续搭桥。</p>
         </div>
-        <div className="portrait-placeholder" aria-label="Liangshanbobo identity signal">
-          <span>{siteIdentity.wordmark}</span><small>NO PORTRAIT · SIGNAL ONLY</small>
-        </div>
+        <dl className="about-facts">
+          <div><dt>位置</dt><dd>上海</dd></div>
+          <div><dt>方向</dt><dd>Agent · RAG · Knowledge Systems</dd></div>
+          <div><dt>状态</dt><dd>Independent Builder</dd></div>
+        </dl>
       </header>
       <div className="about-grid">
         <section className="about-copy">

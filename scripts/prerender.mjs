@@ -8,7 +8,7 @@ const base = build.basename === "/" ? "" : build.basename.replace(/\/$/, "");
 const articlePaths = (await readdir("app/content/articles"))
   .filter((file) => file.endsWith(".md"))
   .map((file) => `/articles/${file.replace(/\.md$/, "")}`);
-const paths = ["/", "/articles", "/projects", "/about", ...articlePaths];
+const paths = ["/", "/articles", "/about", ...articlePaths];
 
 for (const pathname of paths) {
   const response = await handleRequest(
