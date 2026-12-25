@@ -88,6 +88,14 @@ kbd { color: var(--text-dim); font: .7rem/1 ui-monospace, "Cascadia Code", Conso
 .writing-meta { color: var(--text-dim); font-size: .68rem; line-height: 1.75; text-align: right; }
 
 
+.contributions { max-width: 800px; margin-top: 4.5rem; scroll-margin-top: 2rem; }
+.contributions article { display: grid; grid-template-columns: 8rem 4rem 1fr; align-items: baseline; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }
+.contributions h3 { margin: 0; font-size: .9rem; }
+.contributions article > span { font-size: .76rem; color: var(--text-soft); }
+.contributions article > .merged, .contributions li span { color: var(--accent); }
+.contributions ul { display: grid; gap: .4rem; font-size: .86rem; color: var(--text-soft); }
+.contributions li a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+
 .work-notes { margin-top: 4.5rem; }
 .work-notes > article { display: grid; grid-template-columns: 90px 210px 1fr; gap: 1.25rem; padding: 1rem 0; border-bottom: 1px solid var(--line); align-items: baseline; }
 .work-notes > article > span { color: var(--text-dim); font-size: .68rem; }
@@ -195,6 +203,8 @@ kbd { color: var(--text-dim); font: .7rem/1 ui-monospace, "Cascadia Code", Conso
   .home-layout { padding-top: 3rem; }
   .writing-row { grid-template-columns: 1fr; gap: .65rem; }
   .writing-meta { text-align: left; }
+  .contributions article { grid-template-columns: 1fr auto; gap: .45rem; }
+  .contributions ul { grid-column: 1 / -1; }
   .work-notes > article { grid-template-columns: 76px 1fr; gap: .65rem 1rem; }
   .work-notes p { grid-column: 2; }
   .page { padding-block: 3.5rem 5rem; }
