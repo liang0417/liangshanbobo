@@ -63,7 +63,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
               {changes.map(([number, summary]) => (
                 <li key={number}>
                   <a href={`https://github.com/${repo}/pull/${number}`} target="_blank" rel="noreferrer">
-                    {summary} <span aria-hidden="true">↗</span>
+                    {summary}<span aria-hidden="true">&nbsp;↗</span>
                   </a>
                 </li>
               ))}
