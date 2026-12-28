@@ -1,6 +1,5 @@
 export const siteIdentity = {
   name: "Liangshanbobo",
-  wordmark: "LIANGSHANBOBO",
   mark: "LSB",
   githubHandle: "liang0417",
   githubUrl: "https://github.com/liang0417",
@@ -10,6 +9,7 @@ export const siteIdentity = {
 export const navigation = [
   { label: "首页", href: "/" },
   { label: "文章", href: "/articles" },
+  { label: "开源", href: "/#open-source" },
   { label: "关于", href: "/about" },
 ];
 
